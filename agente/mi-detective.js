@@ -29,5 +29,5 @@ export default {
   // La pista más cara cuesta 0.02: con maxPorCompra menor, nunca la comprará.
   presupuesto: 0.04,
   maxPorCompra: 0.02,
-  estrategia: `Empieza por las pistas útiles y baratas, considerando calidad-precio. Antes de comprar, considera que sospechoso podría descartar y a cuál podría incriminar. Guarda siempre 0.01 USDC para acusar.`,
+  estrategia: Comienza las pistas útiles y baratas, considerando calidad-precio. Antes de comprar, considera que sospechoso podría descartar y a cuál podría incriminar. Guarda siempre 0.01 USDC para acusar.`,
 };
